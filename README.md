@@ -106,7 +106,3 @@ Power BI Desktop, Power Query (M), DAX, Azure Maps, Infographic Designer custom 
 - **Average cost for two is not currency-normalised.** Restaurants are priced in their local currency (INR, USD, BRL, and so on), so the 1,199.21 figure and the cost gauge are best read within a single country or city.
 - The overall average rating (2.67) is a simple average across all restaurants and has not been weighted by vote count.
 - The original Excel source files are not included in this repo; the cleaned data lives inside the `.pbix`.
-
-## Author
-
-Melanie Paes · [LinkedIn](https://www.linkedin.com/in/melanie-paes-74278b6) · Jersey City, NJ
